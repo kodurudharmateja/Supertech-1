@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Builder: Supertech</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/builder.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="index.html" aria-label="Supertech home"><svg viewBox="0 0 30 38" aria-hidden="true"><path d="M2 3h26v15H19v4h-8v-4H2z" fill="#c2185b"/><path d="M2 20h7v4h12v-4h7v15H2z" fill="#4527a0"/></svg></a>
+  <input id="project-name" aria-label="Project name" maxlength="60">
+  <div class="modes" role="group" aria-label="Workspace">
+    <button id="mode-parts" aria-pressed="true">Parts</button><button id="mode-blocks" aria-pressed="false">Blocks</button>
+  </div>
+  <span id="saved" role="status"></span>
+  <button class="btn" id="open-projects">Projects</button>
+  <button class="btn" id="save-file">Save file</button>
+  <button class="btn" id="export-app">Export app</button>
+</header>
+<main class="desk">
+  <section class="work">
+    <div id="parts-view">
+      <div class="shelf"><h2>Add a part</h2><div id="palette"></div></div>
+      <div class="inspect" id="inspector"></div>
+    </div>
+    <div id="blocks-view" hidden><div id="workspace"></div></div>
+  </section>
+  <aside class="try">
+    <button class="btn main" id="play">Play</button>
+    <div id="screens" role="group" aria-label="Screens"></div>
+    <div class="phone"><div class="phone-bar" id="phone-name"></div><div class="phone-screen" id="phone-screen"></div></div>
+    <div id="hidden-parts" aria-label="Parts with no picture on screen"></div>
+    <p id="run-error" role="alert"></p>
+  </aside>
+</main>
+<dialog id="projects" aria-labelledby="projects-title">
+  <h2 id="projects-title">Projects in this browser</h2>
+  <ul id="project-list"></ul>
+  <h3>Start a new one</h3>
+  <div id="new-list"></div>
+  <div class="dialog-end"><label class="btn">Open a saved file<input type="file" id="open-file" accept=".json"></label><button class="btn" id="close-projects">Close</button></div>
+</dialog>
+<script src="vendor/blockly/blockly_compressed.js"></script>
+<script src="vendor/blockly/blocks_compressed.js"></script>
+<script src="vendor/blockly/javascript_compressed.js"></script>
+<script src="vendor/blockly/en.js"></script>
+<script src="js/runtime.js"></script>
+<script src="js/components.js"></script>
+<script src="js/options.js"></script>
+<script src="js/blocks.js"></script>
+<script src="js/more-blocks.js"></script>
+<script src="js/templates.js"></script>
+<script src="js/builder.js"></script>
+</body>
+</html>

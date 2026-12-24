@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supertech: build phone apps with blocks</title>
+<meta name="description" content="A free, beginner-friendly app builder that works in your browser.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="index.html"><svg viewBox="0 0 30 38" aria-hidden="true"><path d="M2 3h26v15H19v4h-8v-4H2z" fill="#c2185b"/><path d="M2 20h7v4h12v-4h7v15H2z" fill="#4527a0"/></svg>Supertech</a>
+  <nav aria-label="Main"><a href="index.html#how">How it works</a><a href="lessons.html">Lessons</a><a href="index.html#teachers">Teachers</a></nav>
+  <a class="btn" href="builder.html">Open builder</a>
+</header>
+<main>
+<section class="hero"><div class="wrap">
+  <h1>Snap blocks together. Get a phone app.</h1>
+  <p>Supertech is a free app builder for beginners. Pick your parts, join the blocks, and try your app beside them as you work.</p>
+  <div class="acts"><a class="btn main" href="builder.html">Start building</a><a class="btn" href="lessons.html">Follow a lesson</a></div>
+</div></section>
+
+<section class="demo wrap" aria-label="Working example">
+  <div class="demo-tabs" id="demo-tabs" role="group" aria-label="Choose an example"></div>
+  <div class="demo-stage">
+    <div class="demo-code">
+      <p id="demo-note"></p>
+      <div id="demo-blocks"></div>
+    </div>
+    <div class="phone"><div class="phone-bar" id="demo-name"></div><div class="phone-screen" id="demo-screen"></div></div>
+  </div>
+</section>
+
+<section class="wrap how" id="how">
+  <h2>From empty screen to working app</h2>
+  <ol>
+    <li><h3>Add the parts</h3><p>Choose from 23 parts, such as buttons, lists, photos and music. Click one and it lands on the phone, ready to rename and recolour.</p></li>
+    <li><h3>Join the blocks</h3><p>Each part brings its own blocks, such as “when Start is tapped”. If two blocks fit together, they make sense together.</p></li>
+    <li><h3>Take it with you</h3><p>Press Play to try it. Export it as one file that opens in the browser on any phone or computer.</p></li>
+  </ol>
+</section>
+
+<section class="teach" id="teachers"><div class="wrap">
+  <h2>Easy to bring into a classroom</h2>
+  <dl>
+    <div><dt>No accounts</dt><dd>Students open the page and start. No email address needed.</dd></div>
+    <div><dt>Nothing to install</dt><dd>It runs in a normal browser, and keeps working from a folder with no internet.</dd></div>
+    <div><dt>Work stays with the student</dt><dd>Projects are kept in that browser. Save a project file to move it or hand it in.</dd></div>
+  </dl>
+  <a class="btn" href="lessons.html">See the five lessons</a>
+</div></section>
+</main>
+<footer><div class="wrap foot">
+  <a class="brand" href="index.html"><svg viewBox="0 0 30 38" aria-hidden="true"><path d="M2 3h26v15H19v4h-8v-4H2z" fill="#c2185b"/><path d="M2 20h7v4h12v-4h7v15H2z" fill="#4527a0"/></svg>Supertech</a>
+  <p>Block editing by <a href="https://github.com/google/blockly">Blockly</a>, an open-source library.</p>
+</div></footer>
+<script src="vendor/blockly/blockly_compressed.js"></script>
+<script src="vendor/blockly/blocks_compressed.js"></script>
+<script src="vendor/blockly/javascript_compressed.js"></script>
+<script src="vendor/blockly/en.js"></script>
+<script src="js/runtime.js"></script>
+<script src="js/components.js"></script>
+<script src="js/blocks.js"></script>
+<script src="js/templates.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
